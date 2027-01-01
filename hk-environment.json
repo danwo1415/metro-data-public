@@ -1,9 +1,9 @@
 {
-  "pm25": 11.9,
+  "pm25": 19.1,
   "unit": "µg/m³",
   "station": "Central/Western",
-  "sourceUpdatedAt": "Fri, 01 Jan 2027 05:00:00 +0800",
-  "publishedAt": "2026-12-31T22:06:35+00:00",
+  "sourceUpdatedAt": "Fri, 01 Jan 2027 10:00:00 +0800",
+  "publishedAt": "2027-01-01T03:07:45+00:00",
   "source": "Hong Kong Environmental Protection Department",
   "sourceUrl": "https://www.aqhi.gov.hk/epd/ddata/html/out/24pc_Eng.xml"
 }
